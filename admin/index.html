@@ -1,1 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <title>Панель управления | Гребневский храм</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="admin-layout">
+
+    <aside class="sidebar">
+
+      <div class="sidebar-brand">
+        <div class="brand-mark">✦</div>
+        <div>
+          <strong>ГРЕБНЕВСКИЙ</strong>
+          <span>ПАНЕЛЬ УПРАВЛЕНИЯ</span>
+        </div>
+      </div>
+
+      <div class="sidebar-label">УПРАВЛЕНИЕ САЙТОМ</div>
+
+      <nav class="sidebar-nav">
+
+        <button class="nav-item active" data-section="dashboard">
+          <span class="nav-icon">⌂</span>
+          Главная
+        </button>
+
+        <button class="nav-item" data-section="pages">
+          <span class="nav-icon">▤</span>
+          Страницы сайта
+        </button>
+
+        <button class="nav-item" data-section="news">
+          <span class="nav-icon">▧</span>
+          Новости и события
+        </button>
+
+        <button class="nav-item" data-section="gallery">
+          <span class="nav-icon">▣</span>
+          Фотогалерея
+        </button>
+
+        <button class="nav-item" data-section="contacts">
+          <span class="nav-icon">⌖</span>
+          Контакты
+        </button>
+
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="../index.html" target="_blank" class="site-link">
+          Открыть сайт
+        </a>
+
+        <span class="sidebar-version">ADMIN PANEL · 1.0</span>
+      </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+      <header class="topbar">
+        <div>
+          <div class="topbar-label">АДМИНИСТРИРОВАНИЕ</div>
+          <h1 id="page-title">Главная</h1>
+        </div>
+
+        <div class="admin-profile">
+          <div class="profile-avatar">А</div>
+          <div>
+            <strong>Администратор</strong>
+            <span>Панель управления</span>
+          </div>
+        </div>
+      </header>
+
+
+      <section class="content-section active" id="dashboard">
+
+        <div class="welcome-card">
+          <div>
+            <span class="eyebrow">ГРЕБНЕВСКИЙ ХРАМ</span>
+            <h2>Добро пожаловать<br>в панель управления</h2>
+            <p>
+              Здесь в будущем можно будет управлять содержимым сайта,
+              новостями, фотографиями и контактной информацией.
+            </p>
+          </div>
+
+          <div class="welcome-symbol">✦</div>
+        </div>
+
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">ОБЗОР</span>
+            <h2>Управление содержимым</h2>
+          </div>
+        </div>
+
+
+        <div class="dashboard-grid">
+
+          <button class="dashboard-card" data-open="pages">
+            <div class="dashboard-icon">▤</div>
+            <h3>Страницы сайта</h3>
+            <p>Редактирование текстов и заголовков страниц.</p>
+            <span>Перейти к разделу</span>
+          </button>
+
+          <button class="dashboard-card" data-open="news">
+            <div class="dashboard-icon">▧</div>
+            <h3>Новости и события</h3>
+            <p>Добавление и редактирование публикаций.</p>
+            <span>Перейти к разделу</span>
+          </button>
+
+          <button class="dashboard-card" data-open="gallery">
+            <div class="dashboard-icon">▣</div>
+            <h3>Фотогалерея</h3>
+            <p>Управление фотографиями сайта.</p>
+            <span>Перейти к разделу</span>
+          </button>
+
+          <button class="dashboard-card" data-open="contacts">
+            <div class="dashboard-icon">⌖</div>
+            <h3>Контакты</h3>
+            <p>Изменение контактной информации.</p>
+            <span>Перейти к разделу</span>
+          </button>
+
+        </div>
+
+        <div class="notice-card">
+          <span class="notice-icon">i</span>
+          <div>
+            <strong>Информация о панели</strong>
+            <p>
+              Сейчас это интерфейс-макет. Для сохранения изменений
+              на основном сайте потребуется подключить серверную часть,
+              базу данных и авторизацию.
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+
+      <section class="content-section" id="pages">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">СОДЕРЖИМОЕ</span>
+            <h2>Страницы сайта</h2>
+            <p>Разделы, содержимое которых планируется редактировать.</p>
+          </div>
+        </div>
+
+        <div class="management-list">
+
+          <div class="management-item">
+            <div><strong>Главная страница</strong><span>index.html</span></div>
+            <span class="status">Подготовлено</span>
+          </div>
+
+          <div class="management-item">
+            <div><strong>История храма</strong><span>history.html</span></div>
+            <span class="status">Подготовлено</span>
+          </div>
+
+          <div class="management-item">
+            <div><strong>О православном центре</strong><span>center.html</span></div>
+            <span class="status">Подготовлено</span>
+          </div>
+
+          <div class="management-item">
+            <div><strong>Новости и события</strong><span>events.html</span></div>
+            <span class="status">Подготовлено</span>
+          </div>
+
+          <div class="management-item">
+            <div><strong>Фотогалерея</strong><span>gallery.html</span></div>
+            <span class="status">Подготовлено</span>
+          </div>
+
+          <div class="management-item">
+            <div><strong>Контакты</strong><span>contacts.html</span></div>
+            <span class="status">Подготовлено</span>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <section class="content-section" id="news">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">ПУБЛИКАЦИИ</span>
+            <h2>Новости и события</h2>
+            <p>Управление новостями и мероприятиями центра.</p>
+          </div>
+        </div>
+
+        <div class="empty-state">
+          <div class="empty-icon">▧</div>
+          <h3>Раздел подготовлен</h3>
+          <p>Здесь появится возможность создавать, редактировать и удалять новости.</p>
+        </div>
+
+      </section>
+
+
+      <section class="content-section" id="gallery">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">ФОТОГРАФИИ</span>
+            <h2>Фотогалерея</h2>
+            <p>Управление изображениями на страницах сайта.</p>
+          </div>
+        </div>
+
+        <div class="empty-state">
+          <div class="empty-icon">▣</div>
+          <h3>Раздел подготовлен</h3>
+          <p>Здесь появится загрузка, просмотр и удаление фотографий.</p>
+        </div>
+
+      </section>
+
+
+      <section class="content-section" id="contacts">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">ИНФОРМАЦИЯ</span>
+            <h2>Контактные данные</h2>
+            <p>Контактная информация организации.</p>
+          </div>
+        </div>
+
+        <div class="empty-state">
+          <div class="empty-icon">⌖</div>
+          <h3>Раздел подготовлен</h3>
+          <p>Здесь появится редактирование адреса, телефона и электронной почты.</p>
+        </div>
+
+      </section>
+
+
+      <footer class="admin-footer">
+        <span>Гребневский храм · Панель управления</span>
+        <span>2026</span>
+      </footer>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
